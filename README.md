@@ -4,7 +4,9 @@
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ClebersonBS/mensagens-api/blob/main/mensagens.ipynb)
 
+> Projeto prático desenvolvido para a **Avaliação Final do Módulo Fundamentos da Programação** (Generation Brasil — Turma AD05), demonstrando como construir uma API REST simples utilizando o ecossistema Google e consumi-la via Python.
 > Projeto prático desenvolvido para a **Avaliação Final do Módulo Fundamentos da Programação** (Generation Brasil — Turma AD05), demonstrando como construir uma API REST simples utilizando o ecossistema Google e consumi-la via Python.
 
 ---
@@ -25,6 +27,7 @@ O objetivo desta aplicação é permitir o envio e a consulta de registros (`nom
 * Leitura e desserialização de respostas **HTTP GET** em formato JSON.
 * Iteração sobre listas de dicionários e reutilização de funções em Python.
 * Exposição de funções `doPost(e)` e `doGet(e)` como endpoint web no Google Apps Script.
+* Execução e testes interativos em ambiente de nuvem utilizando **Google Colab** (`.ipynb`).
 
 ---
 
