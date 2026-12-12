@@ -9,13 +9,13 @@
 > Projeto prático desenvolvido para a **Avaliação Final do Módulo Fundamentos da Programação** (Generation Brasil — Turma AD05), demonstrando como construir uma API REST simples utilizando o ecossistema Google e consumi-la via Python.
 > Projeto prático desenvolvido para a **Avaliação Final do Módulo Fundamentos da Programação** (Generation Brasil — Turma AD05), demonstrando como construir uma API REST simples utilizando o ecossistema Google e consumi-la via Python.
 
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ClebersonBS/mensagens-api/blob/main/mensagens.ipynb)
 ---
 
 ## 🔗 Acesso Rápido aos Recursos
 
 * 📓 **Notebook Executivo (Google Colab):** [Abrir `mensagens.ipynb` no Colab](https://colab.research.google.com/drive/1PikrgRymtakgeWxNufVb0ngAAj1y_mMQ)
 * 📊 **Base de Dados (Google Sheets):** [Visualizar Planilha de Registros](https://docs.google.com/spreadsheets/d/18lUtRMLSS3HYW4MTAlflkJFVG99_MTTtqjY-G5bP4Fs/edit?usp=sharing)
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ClebersonBS/mensagens-api/blob/main/mensagens.ipynb)
 
 ---
 
